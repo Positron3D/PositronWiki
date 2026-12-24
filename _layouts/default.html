@@ -131,7 +131,9 @@
         if (!box.children.length) return;
         if (narrow.matches) {
           var heading = article.querySelector("h1");
-          if (heading) heading.after(toc);
+          var lede = heading && heading.nextElementSibling;
+          if (lede && lede.tagName === "P") lede.after(toc);
+          else if (heading) heading.after(toc);
           else article.prepend(toc);
         } else if (toc.parentElement === article) {
           article.before(toc);
