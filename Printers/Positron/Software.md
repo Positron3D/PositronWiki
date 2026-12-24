@@ -10,8 +10,8 @@ dateCreated: 2024-10-30T22:20:41.670Z
 
 # Software and Firmware
 ## Board Firmware
-Page for updating the LDO toolhead firmware: [Firmware](/Printers/Positron/Software/Firmware)
+Page for updating the LDO toolhead firmware: [Firmware](Firmware)
 ## Klipper Config and Calibrate
-Page for Positron specific configs and updates: [Printer Configs](/Printers/Positron/Software/PrinterConfigs)
+Page for Positron specific configs and updates: [Printer Configs](PrinterConfigs)
 ## Re-imaging the Pi Touchscreen
-Page for updating or fixing the Touchscreen Software: [Pi Imaging](/Printers/Positron/Software/PiImaging)
+Page for updating or fixing the Touchscreen Software: [Pi Imaging](PiImaging)

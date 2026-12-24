@@ -58,7 +58,7 @@ gcode:
 ---
 ## Photos of Macro in Use
 ### From Fluidd web Browser
-![rollout_fluidd_image.jpg](/rollout_fluidd_image.jpg)
+![rollout_fluidd_image.jpg](../../../../rollout_fluidd_image.jpg)
 ### Touchscreen Photos
-![rollout_photo_macro.jpg](/rollout_photo_macro.jpg)
-![rollout_photo_options.jpg](/rollout_photo_options.jpg)
+![rollout_photo_macro.jpg](../../../../rollout_photo_macro.jpg)
+![rollout_photo_options.jpg](../../../../rollout_photo_options.jpg)

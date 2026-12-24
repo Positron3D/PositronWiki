@@ -54,19 +54,19 @@ If you have a Batch 2 kit with an endstop, skip to step 3.
     -   This should mean that the end stop has continuity when not triggered.
 3.  Mount it to the Extruder using M2x10 bolts, it will thread into plastic.
     
-    -   <img src="/Printers/Positron/Mods/z_endstop/endstopphoto.png" alt="Endstop Photo" width="400"/>
+    -   <img src="../z_endstop/endstopphoto.png" alt="Endstop Photo" width="400"/>
 4.  Wire the endstop to Z\_ENDSTOP pins on the MCU
     
     -   GPIO3 is the pin, Z\_Stop on PCB Silk Screen
     -   Move the Jumper above the Z\_Endstop pin to the left, bridging `ZSTOP` and `SIG`
-    -   <img src="/Printers/Positron/Mods/z_endstop/mcupins.png" alt="MCU Pins" width="400"/>
+    -   <img src="../z_endstop/mcupins.png" alt="MCU Pins" width="400"/>
     
 ## Printer.CFG Changes
-If you haven't already, [update your Printer.CFG to the latest release.](https://wiki.positron3d.com/en/Printers/Positron/Software/PrinterConfigs)
+If you haven't already, [update your Printer.CFG to the latest release.](../../Software/PrinterConfigs)
 
 The latest configs are already configured to use the Z_Endstop.
 
-![martychang.gif](/Printers/Positron/Mods/z_endstop/martychang.gif)
+![martychang.gif](../z_endstop/martychang.gif)
 
 ## Comments, Feedback, and additional Troubleshooting.
 If things aren't working as expected, please note what is wrong and provide feedback to @TheNomad, The Positron Team, and LDO. You can also [join our Discord](https://discord.gg/5ZeAGEkU7G) to submit a support ticket, ask the community questions, and provide other feedback.

@@ -1,0 +1,13 @@
+title: Positron 3D Wiki
+description: Build, hardware, and software docs for the Positron printer.
+url: https://positron3d.github.io
+baseurl: /PositronWiki
+theme: jekyll-theme-cayman
+permalink: pretty
+exclude:
+  - server
+  - package.json
+  - config.yml
+  - node_modules
+  - vendor
+  - README.md
