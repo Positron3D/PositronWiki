@@ -5,7 +5,7 @@ description: The other Positron 3D projects, next to the Positron V3.2 wiki.
 
 # Projects
 
-This wiki is the manual for the Positron V3.2. The other work sits in its own repos. Names and how we talk about them come from the Positron 3D brand manual.
+Notes for each Positron 3D project. Names and how we talk about them come from the brand manual. The Positron V3.2 build guide stays in this wiki. Everything else links out.
 
 ## Positron V3.2
 
@@ -57,8 +57,10 @@ Browser extension (Chrome and Firefox) that syncs a GitHub repo to a Printables 
 
 - Repo: [Positron3D/Radiation](https://github.com/Positron3D/Radiation)
 
-## Also in the family
+## Proton
 
-Proton is another printer under the Positron brand. There is no public repo for it.
+Another printer under the Positron brand. There is no public repo for it.
 
-Gravity is the CAD collaboration app. It uses the same amber-on-dark brand. Its repo is not public.
+## Gravity
+
+CAD collaboration app. It uses the same amber-on-dark brand. Its repo is not public.

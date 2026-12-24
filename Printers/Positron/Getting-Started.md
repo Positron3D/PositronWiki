@@ -49,3 +49,19 @@ The “Front of the Bed” is the printing surface, it is the side that faces **
 # THE CAD
 
 Check out the CAD files on our [Github page.](https://github.com/Positron3D/Positron/tree/main/Printed%20Parts%20%26%20CAD%20Models/CAD%20Files)
+
+# After you finish the build
+
+1. Once you've finished your build (including the [z_endstop](Mods/Z-Endstop/)), update your Pi with the [latest image](Software/PiImaging/) (This will ensure you have the latest updates)
+2. Run [PID tuning](https://www.obico.io/blog/klipper-pid-tuning/) on your hotend and bed
+3. Hot–tighten your nozzle
+4. [Calibrate your Z endstop](https://www.klipper3d.org/Manual_Level.html#calibrating-a-z-endstop)
+5. [Level your bed](General_Care/Bed_Leveling/)
+6. Run [Input Shaper Calibration](Software/PrinterConfigs/#input-shaper)
+7. [Tune your Sensorless Homing](Software/PrinterConfigs/#driver-strengths-sensorless-homing)
+8. Download the latest [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) release, a Positron profile is included! *(Hi Jeff)*
+9. Get printing! Here's a [XY Cube made just for Positron](https://www.printables.com/model/936444-positron-posixy-cube)!
+
+# BOM
+
+[Here are all the parts needed to make a Positron V3.2.](https://docs.ldomotors.com/en/Positron/positron_v32/Positron_V32_Bom)
