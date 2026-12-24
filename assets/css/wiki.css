@@ -228,8 +228,29 @@ body:has(.nav-toggle:focus-visible) .menu {
 }
 
 @media (max-width: 899px) {
+  .top {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
+  .brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
   .menu {
     display: inline-flex;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .top-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-left: 0;
+    flex-wrap: wrap;
   }
 
   .shell {
