@@ -189,6 +189,21 @@
 
       var field = document.querySelector(".find input");
       var nav = document.querySelector("aside.nav");
+      Array.prototype.forEach.call(document.querySelectorAll("a[href]"), function (link) {
+        var href = link.getAttribute("href");
+        if (!href || href.charAt(0) === "#" || href.indexOf("mailto:") === 0) return;
+        var url;
+        try {
+          url = new URL(href, location.href);
+        } catch (err) {
+          return;
+        }
+        if (url.protocol !== "http:" && url.protocol !== "https:") return;
+        if (url.hostname === location.hostname) return;
+        link.target = "_blank";
+        if (!link.rel) link.rel = "noopener noreferrer";
+      });
+
       field.addEventListener("input", function () {
         var needle = field.value.trim().toLowerCase();
         Array.prototype.forEach.call(nav.querySelectorAll(".nav-scroll > a"), function (link) {
