@@ -21,6 +21,8 @@ Having issues with the touchscreen controller, need to reinstall the OS, or perf
 
 To edit a page, change it on GitHub and commit. If you don't have write access, open a pull request. Questions and build talk stay in [The Positron Discord](https://discord.com/invite/positron).
 
+Other Positron 3D work, including Prusawire and the Gluon Extruder, is on the [projects page](Projects).
+
 # Finished your build? Here's what's next:
 1. Once you've finished your build (including the [z_endstop](Printers/Positron/Mods/Z-Endstop)), update your Pi with the [latest image](Printers/Positron/Software/PiImaging) (This will ensure you have the latest updates)
 2. Run [PID tuning](https://www.obico.io/blog/klipper-pid-tuning/) on your hotend and bed
