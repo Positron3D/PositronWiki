@@ -12,21 +12,24 @@ dateCreated: 2024-08-01T04:07:12.243Z
 
 This handbook is for the LDO Positron V3.2 kit from The Positron Team and LDO. It is not the Prusawire conversion, and it is not Proton.
 
-Assembly takes about 10 hours, not counting printed parts. The picture guide is the [LDO assembly manual](https://www.ldomotion.com/p/assembly/Positron-V32). The chapters here are the Positron notes that go with it.
+Assembly takes about 10 hours, not counting printed parts. The picture steps are LDO's current guides, in the order below. Prepare the printed parts on this wiki before you start: [heat-set inserts and support cleanup](../Assembly/01PreparingPrintedParts/).
 
 ## Assemble the printer
 
-Start with the printed parts.
+Follow LDO's guides in this order.
 
-1. [01 Printed parts](../Assembly/01PreparingPrintedParts/)
-2. [02 Spool holder](../Assembly/02SpoolHolder/)
-3. [03 Touch screen](../Assembly/03TouchScreen/)
-4. [04 Bed V holder](../Assembly/04BedVHolder/)
-5. [05 Extruder](../Assembly/05Extruder/)
-6. [06 Z drive](../Assembly/06ZDrive/)
-7. [07 Z column](../Assembly/07ZColumn/)
-8. [08 Baseplate](../Assembly/08Baseplate/)
-9. [09 Final assembly](../Assembly/09FinalAssembly/)
+1. [Extruder](https://ldomotion.com/guides/1---positron-v32---extruder)
+2. [Z column](https://ldomotion.com/guides/2---positron-v32---z-column)
+3. [Z drive](https://ldomotion.com/guides/3---positron-v32---z-drive)
+4. [Bed V holder](https://ldomotion.com/guides/4---positron-v32---bed-v-holder)
+5. [Touch panel](https://ldomotion.com/guides/5---positron-v32---touch-panel)
+6. [Toolhead](https://ldomotion.com/guides/6---positron-v32---toolhead)
+7. [Spool holder](https://ldomotion.com/guides/7---positron-v32---spool-holder)
+8. [Base plate](https://ldomotion.com/guides/8---positron-v32---base-plate)
+9. [Final assembly](https://ldomotion.com/guides/9---positron-v32---final-assembly)
+10. [Folding](https://ldomotion.com/guides/10---positron-v32---folding)
+
+The whole set is at [ldomotion.com/guides](https://ldomotion.com/guides). The parts list is the [LDO bill of materials](https://docs.ldomotors.com/positron/positron-v32/positron-v32-bom).
 
 ## After assembly
 
@@ -55,8 +58,8 @@ below. Some items may become optional if the kit provides them in the future.
 
 We've estimated that Assembly will take around 10 hours (Minus printing the parts).
 
-The LDO Assembly guide will walk you through the assembly of the printer:  
-[https://www.ldomotion.com/p/assembly/Positron-V32](https://www.ldomotion.com/p/assembly/Positron-V32)
+The LDO assembly guides will walk you through the assembly of the printer:  
+[https://ldomotion.com/guides](https://ldomotion.com/guides)
 ## Klipper Firmware
 After the printer has been assembled please update the configs before starting a test print or tuning. [Positron Config Github](https://github.com/Positron3D/PositronConfig) 
 ## Known Issues

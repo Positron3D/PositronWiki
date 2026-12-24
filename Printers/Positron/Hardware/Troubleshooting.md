@@ -91,7 +91,7 @@ Disable \[BED\_TILT\] in your printer.cfg if it isn't disabled already.
 Print the cube and adjust the bed knobs to get the front of the bed level with each other, then adjust your Z-Offset for front/back.
 
 # Updating Firmware
-[Follow this guide for updating toolboard Firmware](https://docs.ldomotors.com/en/Positron/electronics)
+[Follow this guide for updating toolboard Firmware](https://docs.ldomotors.com/positron/electronics)
 
 # Hotend Nozzle Change
 ## Required Tools;

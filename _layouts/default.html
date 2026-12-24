@@ -88,7 +88,11 @@
       {% endunless %}
       {% if chapter_n > 0 %}
         <p class="chapter">Chapter {{ chapter_n }} of {{ chapter_total }}</p>
-        <p class="chapter-note">Photos for this step are in the <a href="https://www.ldomotion.com/p/assembly/Positron-V32">LDO assembly manual</a>. This page is the Positron note that goes with it.</p>
+        {% if page.ldo_guide %}
+        <p class="chapter-note">Picture steps for this part are in the <a href="{{ page.ldo_guide }}">LDO guide</a>.</p>
+        {% else %}
+        <p class="chapter-note">Picture steps for the build are in <a href="https://ldomotion.com/guides">LDO's assembly guides</a>.</p>
+        {% endif %}
       {% endif %}
       {{ content }}
     </article>
