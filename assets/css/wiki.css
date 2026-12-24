@@ -128,7 +128,7 @@ aside.nav {
   min-width: 0;
 }
 
-article {
+.shell > article {
   grid-area: article;
 }
 
