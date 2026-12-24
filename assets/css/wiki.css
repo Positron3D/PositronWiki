@@ -15,8 +15,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 14px var(--positron-layout-gutter);
+  gap: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  flex-wrap: wrap;
+  padding: calc(12px + env(safe-area-inset-top)) calc(var(--positron-layout-gutter) + env(safe-area-inset-right)) 12px calc(var(--positron-layout-gutter) + env(safe-area-inset-left));
   background: var(--surface);
   border-bottom: 1px solid var(--border);
 }
@@ -41,14 +45,43 @@ body {
   gap: 16px;
 }
 
-.top-links a {
+.top-links {
+  margin-left: auto;
+}
+
+.top-links a,
+.menu {
   color: var(--muted);
   text-decoration: none;
   font-weight: 700;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
 }
 
-.top-links a:hover {
+.top-links a:hover,
+.menu:hover {
   color: var(--accent);
+}
+
+.nav-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  border: 0;
+}
+
+.menu {
+  display: none;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--positron-radius-pill);
+  background: var(--surface-2);
+  cursor: pointer;
 }
 
 .shell {
@@ -57,7 +90,15 @@ body {
   gap: 36px;
   max-width: var(--maxw);
   margin: 0 auto;
-  padding: 28px var(--positron-layout-gutter) 72px;
+  padding: 28px calc(var(--positron-layout-gutter) + env(safe-area-inset-right)) calc(72px + env(safe-area-inset-bottom)) calc(var(--positron-layout-gutter) + env(safe-area-inset-left));
+}
+
+aside {
+  position: sticky;
+  top: 76px;
+  align-self: start;
+  max-height: calc(100vh - 96px);
+  overflow: auto;
 }
 
 .eyebrow {
@@ -71,8 +112,10 @@ body {
 
 aside > a,
 aside li a {
-  display: block;
-  padding: 5px 0;
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 0;
   color: var(--muted);
   text-decoration: none;
 }
@@ -100,6 +143,13 @@ article h3 {
 article p,
 article li {
   color: var(--muted);
+  max-width: 68ch;
+}
+
+article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  overflow-x: auto;
 }
 
 article a {
@@ -107,10 +157,13 @@ article a {
 }
 
 article img {
-  max-width: 100%;
+  display: block;
+  max-width: min(100%, 40em);
   height: auto;
   border-radius: var(--positron-radius-chip);
 }
+
+
 
 article code,
 article pre {
@@ -140,7 +193,8 @@ article pre code {
 
 article table {
   border-collapse: collapse;
-  width: 100%;
+  width: max-content;
+  min-width: 100%;
 }
 
 article th,
@@ -155,7 +209,9 @@ article td {
 }
 
 .edit a {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 8px 16px;
   border-radius: var(--positron-radius-pill);
   background: var(--accent-2);
@@ -164,14 +220,46 @@ article td {
   text-decoration: none;
 }
 
-@media (max-width: 800px) {
-  .shell {
-    grid-template-columns: 1fr;
-    gap: 20px;
+a:focus-visible,
+.menu:focus-visible,
+body:has(.nav-toggle:focus-visible) .menu {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 899px) {
+  .menu {
+    display: inline-flex;
   }
 
-  .top {
-    align-items: flex-start;
-    flex-direction: column;
+  .shell {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding-top: 16px;
+  }
+
+  aside {
+    display: none;
+    position: static;
+    max-height: none;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--positron-radius-card);
+  }
+
+  .nav-toggle:checked ~ .shell aside {
+    display: block;
+  }
+
+  aside > a,
+  aside li a {
+    min-height: 44px;
+  }
+
+  .edit a {
+    width: 100%;
+    justify-content: center;
   }
 }

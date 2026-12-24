@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{{ page.title | default: site.title }} | {{ site.title }}</title>
   <link rel="icon" href="{{ '/assets/brand/positron-mark-amber-64.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,9 @@
       <a href="https://github.com/Positron3D/PositronWiki">GitHub</a>
       <a href="https://discord.com/invite/positron">Discord</a>
     </nav>
+    <label class="menu" for="nav-toggle">Menu</label>
   </header>
+  <input class="nav-toggle" id="nav-toggle" type="checkbox">
   <div class="shell">
     <aside>
       <p class="eyebrow">Pages</p>
