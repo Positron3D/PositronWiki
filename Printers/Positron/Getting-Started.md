@@ -18,28 +18,28 @@ Assembly takes about 10 hours, not counting printed parts. The picture guide is 
 
 Start with the printed parts.
 
-1. [01 Printed parts](Assembly/01PreparingPrintedParts/)
-2. [02 Spool holder](Assembly/02SpoolHolder/)
-3. [03 Touch screen](Assembly/03TouchScreen/)
-4. [04 Bed V holder](Assembly/04BedVHolder/)
-5. [05 Extruder](Assembly/05Extruder/)
-6. [06 Z drive](Assembly/06ZDrive/)
-7. [07 Z column](Assembly/07ZColumn/)
-8. [08 Baseplate](Assembly/08Baseplate/)
-9. [09 Final assembly](Assembly/09FinalAssembly/)
+1. [01 Printed parts](../Assembly/01PreparingPrintedParts/)
+2. [02 Spool holder](../Assembly/02SpoolHolder/)
+3. [03 Touch screen](../Assembly/03TouchScreen/)
+4. [04 Bed V holder](../Assembly/04BedVHolder/)
+5. [05 Extruder](../Assembly/05Extruder/)
+6. [06 Z drive](../Assembly/06ZDrive/)
+7. [07 Z column](../Assembly/07ZColumn/)
+8. [08 Baseplate](../Assembly/08Baseplate/)
+9. [09 Final assembly](../Assembly/09FinalAssembly/)
 
 ## After assembly
 
-Work through the [checklist](#after-you-finish-the-build) before a real print. You will also want the [printer configs](Software/PrinterConfigs/), the [Pi image](Software/PiImaging/), and [bed leveling](General_Care/Bed_Leveling/).
+Work through the [checklist](#after-you-finish-the-build) before a real print. You will also want the [printer configs](../Software/PrinterConfigs/), the [Pi image](../Software/PiImaging/), and [bed leveling](../General_Care/Bed_Leveling/).
 
 ## Keep it running
 
-- [Maintenance](Maintenance/)
-- [Cleaning](Maintenance/Cleaning/)
+- [Maintenance](../Maintenance/)
+- [Cleaning](../Maintenance/Cleaning/)
 
 ## When something's wrong
 
-- [Hardware troubleshooting](Hardware/Troubleshooting/)
+- [Hardware troubleshooting](../Hardware/Troubleshooting/)
 - [General troubleshooting](../../General_Troubleshooting/)
 
 ## Tools and Supplies
@@ -86,16 +86,16 @@ Check out the CAD files on our [Github page.](https://github.com/Positron3D/Posi
 
 ## After you finish the build
 
-1. Once you've finished your build (including the [z_endstop](Mods/Z-Endstop/)), update your Pi with the [latest image](Software/PiImaging/) (This will ensure you have the latest updates)
+1. Once you've finished your build (including the [z_endstop](../Mods/Z-Endstop/)), update your Pi with the [latest image](../Software/PiImaging/) (This will ensure you have the latest updates)
 2. Run [PID tuning](https://www.obico.io/blog/klipper-pid-tuning/) on your hotend and bed
 3. Hot–tighten your nozzle
 4. [Calibrate your Z endstop](https://www.klipper3d.org/Manual_Level.html#calibrating-a-z-endstop)
-5. [Level your bed](General_Care/Bed_Leveling/)
-6. Run [Input Shaper Calibration](Software/PrinterConfigs/#input-shaper)
-7. [Tune your Sensorless Homing](Software/PrinterConfigs/#driver-strengths-sensorless-homing)
+5. [Level your bed](../General_Care/Bed_Leveling/)
+6. Run [Input Shaper Calibration](../Software/PrinterConfigs/#input-shaper)
+7. [Tune your Sensorless Homing](../Software/PrinterConfigs/#sensorless-homing-tuning)
 8. Download the latest [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer) release, a Positron profile is included! *(Hi Jeff)*
 9. Get printing! Here's a [XY Cube made just for Positron](https://www.printables.com/model/936444-positron-posixy-cube)!
 
 ## BOM
 
-[Here are all the parts needed to make a Positron V3.2.](https://docs.ldomotors.com/en/Positron/positron_v32/Positron_V32_Bom)
+[Here are all the parts needed to make a Positron V3.2.](https://docs.ldomotors.com/positron/positron-v32/positron-v32-bom)

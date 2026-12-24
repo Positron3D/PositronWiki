@@ -13,7 +13,7 @@ These are some general troubleshooting guides that are not explictly for Positro
 
 ## Hotend Nozzle Change
 ### Required Tools;
-1. [Torque Wrench](https://www.sliceengineering.com/products/nozzle-torque-wrench-1-5-nm?srsltid=AfmBOoq-cz-TWv2R4o5gOmMkJfuE1jVtgWKiXF5-0aXs6SY57TesXnbt)
+1. [Torque Wrench](https://www.sliceengineering.com/products/nozzle-torque-wrench-1-5-nm)
 2. Or befitting wrench
 
 ### Guide

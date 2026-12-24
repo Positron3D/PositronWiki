@@ -32,10 +32,9 @@ Compact planetary extruder, designed by TheNomad for Positron 3D. It uses parts 
 
 ## CLEAR Enclosure
 
-The Cost-effective Linear Extrusion Applied Roll-wrap enclosure, for Positron derivatives. Posi-Wrap is sold exclusively through KB-3D.
+The Cost-effective Linear Extrusion Applied Roll-wrap enclosure, for Positron derivatives. Posi-Wrap is sold only through KB-3D. The product page is not on the store right now.
 
 - Repo: [Positron3D/Positron-CLEAR-Enclosure](https://github.com/Positron3D/Positron-CLEAR-Enclosure)
-- Posi-Wrap: [KB-3D](https://kb-3d.com/store/positron/9276-positron-posi-wrap-for-clear-50-sq-ft.html)
 
 ## CADScope
 

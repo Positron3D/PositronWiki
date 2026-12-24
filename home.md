@@ -55,10 +55,9 @@ dateCreated: 2024-08-02T20:25:10.846Z
   </div>
   <div class="card">
     <h3 id="clear">CLEAR</h3>
-    <p class="chips"><span class="chip">Available via KB-3D</span></p>
-    <p>Roll-wrap enclosure for Positron derivatives. Cost-effective Linear Extrusion Applied Roll-wrap. Posi-Wrap is sold only through KB-3D.</p>
-    <a class="go" href="https://kb-3d.com/store/positron/9276-positron-posi-wrap-for-clear-50-sq-ft.html">Posi-Wrap at KB-3D</a>
-    <p class="more"><a href="https://github.com/Positron3D/Positron-CLEAR-Enclosure">Repo</a></p>
+    <p class="chips"><span class="chip">Public design</span></p>
+    <p>Roll-wrap enclosure for Positron derivatives. Cost-effective Linear Extrusion Applied Roll-wrap. Posi-Wrap is sold only through KB-3D, and that product page is not on the store right now.</p>
+    <a class="go" href="https://github.com/Positron3D/Positron-CLEAR-Enclosure">Repo</a>
   </div>
 </div>
 

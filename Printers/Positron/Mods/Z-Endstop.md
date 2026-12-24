@@ -23,7 +23,7 @@ This is a fairly easy mod requiring minimal soldering skills and minimum code ch
 
 ## Required Equipment / Tools
 ### Printed Parts
-- [Extruder Body with Endstop Attachment](https://github.com/Positron3D/Positron/blob/main/Printed%20Parts%20%26%20CAD%20Models/Current%20Release%20Printed%20Parts/Extruder/Extruder_Motor_Plate%20-%201x%20-%20Accent%20-%20V1.0.stl)
+- [Extruder Body with Endstop Attachment](https://github.com/Positron3D/Positron/blob/main/Printed%20Parts%20%26%20CAD%20Models/Current%20Release%20Printed%20Parts/Extruder/OLD%20Extruder%20v1/Extruder_Motor_Plate%20-%201x%20-%20Accent%20-%20V1.0.stl)
 
 ### Hardware
 -   [Microswitch with Lever](https://www.amazon.com/ThtRht-Printer-Endstop-Momentary-Switches/dp/B0CB85485W)
