@@ -182,8 +182,11 @@ article code {
 }
 
 article pre {
+  max-width: 100%;
   padding: 12px 14px;
   overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 article pre code {
@@ -209,6 +212,7 @@ article td {
 }
 
 .edit a {
+  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -254,7 +258,7 @@ body:has(.nav-toggle:focus-visible) .menu {
   }
 
   .shell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 8px;
     padding-top: 16px;
   }
