@@ -13,6 +13,12 @@ dateCreated: 2024-08-02T20:25:10.846Z
 
 *The wiki is still under construction, please pardon our dust*
 
+This manual is for the Positron V3.2. If you are here for another project, start there.
+
+- **Positron V3.2** is this wiki. [Get started](Printers/Positron/Getting-Started) if you have a new kit.
+- **Prusawire** docs are at [prusawire.positron3d.com](https://prusawire.positron3d.com). It is an unofficial MK3/MK4 to Switchwire conversion, and it is not affiliated with Prusa Research or Voron Design.
+- **Gluon Extruder**, CLEAR, CADScope, and the rest are on the [projects page](Projects).
+
 <img src="positron_v3.2.0_render.png" style="width:40em"/>
 
 Just starting your LDO Positron kit? [**Get Started Here**](Printers/Positron/Getting-Started)
