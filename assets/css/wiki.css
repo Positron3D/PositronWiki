@@ -269,6 +269,58 @@ article blockquote.is-warning {
   border-left-color: var(--positron-status-warning);
 }
 
+article blockquote.is-warning::before {
+  content: "Important";
+  display: block;
+  margin-bottom: 6px;
+  color: var(--positron-status-warning);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+article blockquote.is-warning.is-stop {
+  border-left-color: var(--positron-status-error);
+}
+
+article blockquote.is-warning.is-stop::before {
+  content: "Warning";
+  color: var(--positron-status-error);
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.crumbs a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.chapter,
+.chapter-note {
+  margin: 0 0 8px;
+}
+
+.chapter {
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.chapter-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 article blockquote p {
   margin: 0;
   max-width: none;

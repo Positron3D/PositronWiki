@@ -9,5 +9,5 @@ dateCreated: 2024-10-31T02:49:09.539Z
 ---
 
 # Printers Landing Page
-The current released printer is the Positron v3.2.
-If you are lost click this link [Getting-Started](Positron/Getting-Started)
+The current released printer is the Positron V3.2.
+The handbook is [here](Positron/Getting-Started).

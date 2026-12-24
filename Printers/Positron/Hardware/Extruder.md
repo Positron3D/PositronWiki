@@ -72,7 +72,6 @@ Parts Needed:
 
 ### Extruder Main Body
 > Batch 1 Extruder Main Body did not use heat set insert but had screws that threaded directly into the printed part.
-{.is-info}
 
 ![main_body_hs.gif](../../../../extruderguide/main_body_hs.gif)
 

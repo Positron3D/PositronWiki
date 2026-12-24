@@ -54,6 +54,42 @@
       <div class="toc-links"></div>
     </nav>
     <article>
+      {% assign crumb_parent_title = "" %}
+      {% assign crumb_parent_url = "" %}
+      {% assign crumb_title = page.title %}
+      {% assign chapter_n = 0 %}
+      {% assign chapter_total = 0 %}
+      {% for item in site.data.nav %}
+        {% if item.url == page.url %}
+          {% assign crumb_title = item.title %}
+        {% endif %}
+        {% for child in item.children %}
+          {% if child.url == page.url %}
+            {% assign crumb_parent_title = item.title %}
+            {% assign crumb_parent_url = item.url %}
+            {% assign crumb_title = child.title %}
+            {% if item.title == "Assembly" %}
+              {% assign chapter_n = forloop.index %}
+              {% assign chapter_total = item.children | size %}
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+      {% unless page.url == "/" %}
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          {% if crumb_parent_url != "" and crumb_parent_url != page.url %}
+            <span aria-hidden="true">/</span>
+            <a href="{{ crumb_parent_url | relative_url }}">{{ crumb_parent_title }}</a>
+          {% endif %}
+          <span aria-hidden="true">/</span>
+          <span>{{ crumb_title }}</span>
+        </nav>
+      {% endunless %}
+      {% if chapter_n > 0 %}
+        <p class="chapter">Chapter {{ chapter_n }} of {{ chapter_total }}</p>
+        <p class="chapter-note">Photos for this step are in the <a href="https://www.ldomotion.com/p/assembly/Positron-V32">LDO assembly manual</a>. This page is the Positron note that goes with it.</p>
+      {% endif %}
       {{ content }}
     </article>
     <footer class="page-foot">

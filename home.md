@@ -15,9 +15,9 @@ Positron 3D is the Positron printer, and a few other machines and tools. Pick th
 
 ## Positron V3.2
 
-Ultra-portable printer from The Positron Team and LDO. The build, tune, and repair notes are this wiki.
+Ultra-portable printer from The Positron Team and LDO. The handbook in this wiki covers the build, the tune, and repairs.
 
-- [Open the manual](Printers/Positron/Getting-Started/)
+- [Open the handbook](Printers/Positron/Getting-Started/)
 - [positron3d.com](https://positron3d.com)
 
 ## Prusawire
