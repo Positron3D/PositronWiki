@@ -96,7 +96,11 @@
       {% assign seq = "" %}
       {% assign last_url = "" %}
       {% for item in site.data.nav %}
-        {% unless item.url == last_url %}
+        {% assign first_child_url = "" %}
+        {% if item.children %}
+          {% assign first_child_url = item.children[0].url %}
+        {% endif %}
+        {% unless item.url == last_url or item.url == first_child_url %}
           {% assign seq = seq | append: item.url | append: "|" | append: item.title | append: "||" %}
           {% assign last_url = item.url %}
         {% endunless %}
