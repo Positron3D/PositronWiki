@@ -31,8 +31,8 @@ dateCreated: 2024-08-02T20:25:10.846Z
   </div>
   <div class="card">
     <h3 id="prusawire">Prusawire</h3>
-    <p class="chips"><span class="chip">Unofficial</span><span class="chip">Release 2026.R1</span></p>
-    <p>Unofficial Prusa MK3/MK4 to Voron Switchwire conversion. The current release is 2026.R1. Prusawire is not affiliated with or endorsed by Prusa Research or Voron Design.</p>
+    <p class="chips"><span class="chip">Release 2026.R1</span></p>
+    <p>Prusa MK3/MK4 to Voron Switchwire conversion. The current release is 2026.R1. Prusawire is not affiliated with or endorsed by Prusa Research or Voron Design.</p>
     <a class="go" href="https://prusawire.positron3d.com">Docs</a>
     <p class="more"><a href="https://configurator.positron3d.com">Build configurator</a></p>
   </div>

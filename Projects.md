@@ -17,7 +17,7 @@ Ultra-portable printer, designed by The Positron Team and LDO.
 
 ## Prusawire
 
-An unofficial Prusa MK3/MK4 to Voron Switchwire conversion. It started as the 2025 April Fools project. The current release is 2026.R1, with a 250 by 210 by 185 mm build volume. Prusawire is not affiliated with or endorsed by Prusa Research or Voron Design.
+A Prusa MK3/MK4 to Voron Switchwire conversion. It started as the 2025 April Fools project. The current release is 2026.R1, with a 250 by 210 by 185 mm build volume. Prusawire is not affiliated with or endorsed by Prusa Research or Voron Design.
 
 - Docs: [prusawire.positron3d.com](https://prusawire.positron3d.com)
 - Repo: [Positron3D/Prusawire](https://github.com/Positron3D/Prusawire)
