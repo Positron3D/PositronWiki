@@ -80,7 +80,7 @@ endstop_pin: probe:z_virtual_endstop    ; IR probe
 This will disable the endstop and use the IR (or other bed probe) for homing
 
 > The IR probe has been unreliable on the glass bed. While it can be used for tramming or mesh compensation with a PCB bed, we still recommend homing with the endstop if possible.
-{.is-warning}
+{: .is-warning}
 
 ## Input Shaper
 While all releases of the Positron v3.2 have a toolhead accelerometer, the preinstalled sd card wasn't always set up to use it. If input shaping isn't working or is throwing an error, try installing the required dependencies:

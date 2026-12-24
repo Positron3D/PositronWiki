@@ -64,6 +64,7 @@ Before delving too deep, make sure your [Configs are up to date.](https://github
 The Positron V3.2 uses two custom boards by LDO communicating over USB, if for some reason your Klipper instance is no longer able to connect to the MCU and PTH boards, please follow this guide.
 
 > **IMPORTANT: Never hot-plug the Toolboard Cable, it may cause a short on the tool-head board which will damage it.**
+{: .is-warning}
 
 1.  Turn off your printer and unplug the Toolboard Cable from the Main Board.
 2.  Power on the printer

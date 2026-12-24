@@ -26,27 +26,126 @@
   </header>
   <input class="nav-toggle" id="nav-toggle" type="checkbox">
   <div class="shell">
-    <aside>
-      <p class="eyebrow">Pages</p>
+    <aside class="nav">
+      <label class="find">
+        <span class="eyebrow">Manual</span>
+        <input type="search" placeholder="Find a page" aria-label="Find a page">
+      </label>
+      <div class="nav-scroll">
+        {% for item in site.data.nav %}
+          {% assign section_on = false %}
+          {% if page.url == item.url %}{% assign section_on = true %}{% endif %}
+          {% for child in item.children %}
+            {% if page.url == child.url %}{% assign section_on = true %}{% endif %}
+          {% endfor %}
+          <a href="{{ item.url | relative_url }}"{% if section_on %} class="section-on"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          {% if item.children %}
+            <ul>
+              {% for child in item.children %}
+                <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </aside>
+    <nav class="toc" id="toc" hidden>
+      <p class="eyebrow">On this page</p>
+      <div class="toc-links"></div>
+    </nav>
+    <article>
+      {{ content }}
+    </article>
+    <footer class="page-foot">
+      {% assign seq = "" %}
+      {% assign last_url = "" %}
       {% for item in site.data.nav %}
-        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
-        {% if item.children %}
-          <ul>
-            {% for child in item.children %}
-              <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
-            {% endfor %}
-          </ul>
+        {% unless item.url == last_url %}
+          {% assign seq = seq | append: item.url | append: "|" | append: item.title | append: "||" %}
+          {% assign last_url = item.url %}
+        {% endunless %}
+        {% for child in item.children %}
+          {% unless child.url == last_url %}
+            {% assign seq = seq | append: child.url | append: "|" | append: child.title | append: "||" %}
+            {% assign last_url = child.url %}
+          {% endunless %}
+        {% endfor %}
+      {% endfor %}
+      {% assign lines = seq | split: "||" %}
+      {% assign seen = false %}
+      {% assign prev_url = "" %}
+      {% assign prev_title = "" %}
+      {% assign next_url = "" %}
+      {% assign next_title = "" %}
+      {% for line in lines %}
+        {% assign parts = line | split: "|" %}
+        {% if parts[0] != "" %}
+          {% if parts[0] == page.url %}
+            {% assign seen = true %}
+          {% elsif seen and next_url == "" %}
+            {% assign next_url = parts[0] %}
+            {% assign next_title = parts[1] %}
+          {% elsif seen == false %}
+            {% assign prev_url = parts[0] %}
+            {% assign prev_title = parts[1] %}
+          {% endif %}
         {% endif %}
       {% endfor %}
-    </aside>
-    <main>
-      <article>
-        {{ content }}
-      </article>
+      {% if prev_url != "" or next_url != "" %}
+        <nav class="neighbors" aria-label="Nearby pages">
+          {% if prev_url != "" %}
+            <a class="prev" href="{{ prev_url | relative_url }}"><span>Previous</span>{{ prev_title }}</a>
+          {% else %}
+            <span></span>
+          {% endif %}
+          {% if next_url != "" %}
+            <a class="next" href="{{ next_url | relative_url }}"><span>Next</span>{{ next_title }}</a>
+          {% endif %}
+        </nav>
+      {% endif %}
       {% if page.path %}
         <p class="edit"><a href="https://github.com/Positron3D/PositronWiki/edit/published/{{ page.path }}">Edit this page on GitHub</a></p>
       {% endif %}
-    </main>
+    </footer>
   </div>
+  <script>
+    (function () {
+      var article = document.querySelector("article");
+      var toc = document.getElementById("toc");
+      var box = toc.querySelector(".toc-links");
+      var heads = article.querySelectorAll("h2, h3");
+      heads.forEach(function (heading) {
+        if (!heading.id) {
+          heading.id = heading.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        }
+        var link = document.createElement("a");
+        link.href = "#" + heading.id;
+        link.textContent = heading.textContent.trim();
+        if (heading.tagName === "H3") link.className = "sub";
+        box.appendChild(link);
+      });
+      if (box.children.length) toc.hidden = false;
+
+      var field = document.querySelector(".find input");
+      var nav = document.querySelector("aside.nav");
+      field.addEventListener("input", function () {
+        var needle = field.value.trim().toLowerCase();
+        Array.prototype.forEach.call(nav.querySelectorAll(".nav-scroll > a"), function (link) {
+          var list = link.nextElementSibling;
+          var items = list && list.tagName === "UL" ? Array.prototype.slice.call(list.children) : [];
+          var self = link.textContent.toLowerCase().indexOf(needle) !== -1;
+          var any = false;
+          items.forEach(function (item) {
+            var hit = needle === "" || self || item.textContent.toLowerCase().indexOf(needle) !== -1;
+            item.hidden = !hit;
+            if (hit) any = true;
+          });
+          var show = needle === "" || self || any;
+          link.hidden = !show;
+          if (list) list.hidden = !show;
+        });
+      });
+    }());
+  </script>
 </body>
 </html>

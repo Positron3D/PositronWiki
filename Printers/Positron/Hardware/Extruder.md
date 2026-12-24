@@ -82,7 +82,7 @@ Parts Needed:
 
 ## Motor Plate and Planetary Gear Shaft
 > For all the M2.5 screws, please use the included LDO screwdriver.
-{.is-warning}
+{: .is-warning}
 
 Parts Needed:
 - 1x Bearing, MF148ZZ
