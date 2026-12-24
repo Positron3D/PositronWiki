@@ -172,7 +172,8 @@
         if (narrow.matches) {
           var heading = article.querySelector("h1");
           var lede = heading && heading.nextElementSibling;
-          if (lede && lede.tagName === "P") lede.after(toc);
+          if (lede && lede.classList && lede.classList.contains("hero")) lede.after(toc);
+          else if (lede && lede.tagName === "P") lede.after(toc);
           else if (heading) heading.after(toc);
           else article.prepend(toc);
         } else if (toc.parentElement === article) {
