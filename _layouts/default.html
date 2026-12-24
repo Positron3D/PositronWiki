@@ -126,6 +126,20 @@
       });
       if (box.children.length) toc.hidden = false;
 
+      var narrow = window.matchMedia("(max-width: 1199px)");
+      function placeToc() {
+        if (!box.children.length) return;
+        if (narrow.matches) {
+          var heading = article.querySelector("h1");
+          if (heading) heading.after(toc);
+          else article.prepend(toc);
+        } else if (toc.parentElement === article) {
+          article.before(toc);
+        }
+      }
+      placeToc();
+      narrow.addEventListener("change", placeToc);
+
       var field = document.querySelector(".find input");
       var nav = document.querySelector("aside.nav");
       field.addEventListener("input", function () {

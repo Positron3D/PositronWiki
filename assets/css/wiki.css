@@ -197,8 +197,17 @@ aside.nav a[aria-current="page"] {
   padding-left: 12px;
 }
 
-.toc a:hover {
+.toc a:hover,
+article .toc a:hover {
   color: var(--accent);
+}
+
+article .toc {
+  margin: 0.2rem 0 1.4rem;
+}
+
+article .toc a {
+  color: var(--muted);
 }
 
 article h1,
@@ -463,6 +472,16 @@ body:has(.nav-toggle:focus-visible) .menu {
     align-self: start;
     max-height: calc(100vh - 96px);
     overflow: auto;
+  }
+}
+
+@media (max-width: 1199px) {
+  .shell,
+  .shell:has(.toc:not([hidden])) {
+    grid-template-columns: 240px minmax(0, 1fr);
+    grid-template-areas:
+      "nav article"
+      "nav foot";
   }
 }
 
