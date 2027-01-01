@@ -5,7 +5,7 @@ description: Tools, terms, the LDO assembly guide and the first print checklist.
 
 # Get started
 
-This is for the LDO Positron V3.2 kit. Building it takes about 10 hours, not counting the printed parts.
+This is for the LDO Positron v3.2 kit. Building it takes about 10 hours, not counting the printed parts.
 
 <figure class="shot"><img src="/assets/photos/community-1.jpg" alt="Kit parts laid out in their cardboard tray" loading="lazy"><figcaption>Parts in the kit tray</figcaption></figure>
 

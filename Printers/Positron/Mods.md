@@ -5,7 +5,7 @@ description: Community mods and accessories, plus our own guides.
 
 # Mods
 
-<figure class="shot"><img src="/assets/photos/techjeeper.jpg" alt="Teal Positron base with honeycomb panels and lighting" loading="lazy"><figcaption>Photo: @TechJeeper</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/techjeeper.jpg" alt="Teal Positron base with honeycomb panels and lighting" loading="lazy"><figcaption>via @TechJeeper</figcaption></figure>
 
 ## Community mods and accessories
 

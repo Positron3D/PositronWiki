@@ -16,14 +16,14 @@ dateCreated: 2024-08-02T20:25:10.846Z
     <p>Handbooks, docs, and configurators for Positron machines and tools. Maintained by the Positron team and contributors.</p>
     <p>Building a Positron? <a href="Printers/Positron/Getting-Started/">Get started here</a>. Converting a Prusa? <a href="#prusawire">Prusawire</a>. Everything else is below.</p>
   </div>
-  <img class="mark" src="positron_v3.2.0_render.png" alt="Positron V3.2, folded open beside the touchscreen">
+  <img class="mark" src="positron_v3.2.0_render.png" alt="Positron v3.2, folded open beside the touchscreen">
 </div>
 
 ## Printers
 
 <div class="cards">
   <div class="card">
-    <h3 id="positron-v32">Positron V3.2</h3>
+    <h3 id="positron-v32">Positron v3.2</h3>
     <p class="chips"><span class="chip">Current</span></p>
     <p>Ultra-portable printer from The Positron Team and LDO. These docs cover the build, setup, maintenance, and repairs.</p>
     <a class="go" href="Printers/Positron/">Open the docs</a>
@@ -50,7 +50,7 @@ dateCreated: 2024-08-02T20:25:10.846Z
   <div class="card">
     <h3 id="gluon-extruder">Gluon Extruder</h3>
     <p class="chips"><span class="chip">6:1 direct drive</span></p>
-    <p>Ultra-compact extruder designed and tested by Georgijs. It holds 23 mm³/s of PETG with a Rapido UHF.</p>
+    <p>Ultra-compact extruder designed and tested by Georgijs. It holds 23 mm³/s of PETG with a Rapido UHF. Still a beta.</p>
     <a class="go" href="https://positron3d.com/gluon.html">See the Gluon</a>
   </div>
   <div class="card">

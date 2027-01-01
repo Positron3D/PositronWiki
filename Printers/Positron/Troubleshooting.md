@@ -13,7 +13,7 @@ description: Connection, binding, first layer and cooling problems.
 
 ## Main board or toolhead not connecting
 
-The Positron V3.2 uses two custom boards by LDO communicating over USB, if for some reason your Klipper instance is no longer able to connect to the MCU and PTH boards, please follow this guide.
+The Positron v3.2 uses two custom boards by LDO communicating over USB, if for some reason your Klipper instance is no longer able to connect to the MCU and PTH boards, please follow this guide.
 
 > Never hot-plug the Toolboard Cable, it may cause a short on the tool-head board which will damage it.
 {: .is-warning .is-stop}

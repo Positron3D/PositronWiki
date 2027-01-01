@@ -1,13 +1,13 @@
 ---
 title: Projects
-description: The other Positron 3D projects, next to the Positron V3.2 wiki.
+description: The other Positron 3D projects, next to the Positron v3.2 wiki.
 ---
 
 # Projects
 
-Notes for each Positron 3D project. Names and how we talk about them come from the brand manual. The Positron V3.2 build guide stays in this wiki. Everything else links out.
+Notes for each Positron 3D project. Names and how we talk about them come from the brand manual. The Positron v3.2 build guide stays in this wiki. Everything else links out.
 
-## Positron V3.2
+## Positron v3.2
 
 Ultra-portable printer, designed by The Positron Team and LDO.
 
@@ -27,6 +27,8 @@ A Prusa MK3/MK4 to Voron Switchwire conversion. It started as the 2025 April Foo
 ## Gluon Extruder
 
 Ultra-compact 6:1 direct drive extruder, designed and tested by Georgijs, building on TheNomad's original Gluon concept. [Specs, flow tests and build cost](https://positron3d.com/gluon.html).
+
+It's still a beta. The files aren't complete and there's no build guide yet. You'll need to get the ring gear made yourself, and don't print the parts in PLA.
 
 - Files: [Gluon Toolhead - Slimstruder on Printables](https://www.printables.com/model/1896716-gluon-toolhead-slimstruder)
 - Original concept: [Positron3D/Gluon-Extruder](https://github.com/Positron3D/Gluon-Extruder)

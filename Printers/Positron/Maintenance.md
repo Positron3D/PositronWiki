@@ -27,7 +27,7 @@ Grease sooner if the rails feel rough, sound dry or squeak. Klipper shows your t
 
 Filament scraps fall into the channels to the left and right of the center rail, where the LED diffuser strips are, and get stuck there. Clear both sides before every print.
 
-<figure class="shot"><img src="/assets/photos/erikbuild2.jpg" alt="Positron base showing the channels to the left and right of the center rail" loading="lazy"><figcaption>The channels to the left and right of the center rail. Photo: @erikbuild</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/erikbuild2.jpg" alt="Positron base showing the channels to the left and right of the center rail" loading="lazy"><figcaption>The channels to the left and right of the center rail, via @erikbuild</figcaption></figure>
 
 1. Let the printer cool, then power it off.
 2. Lift out loose scraps with tweezers.

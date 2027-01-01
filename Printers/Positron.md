@@ -1,12 +1,12 @@
 ---
-title: Positron V3.2
-description: How the Positron V3.2 is designed, how it works, and where to start.
+title: Positron v3.2
+description: How the Positron v3.2 is designed, how it works, and where to start.
 phone_toc: false
 ---
 
-# Positron V3.2
+# Positron v3.2
 
-<figure class="shot"><img src="/assets/photos/nero3d.jpg" alt="Teal and black Positron set up outdoors on top of its carry case" loading="lazy"><figcaption>Photo: @Nero3D</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/nero3d.jpg" alt="Teal and black Positron set up outdoors on top of its carry case" loading="lazy"><figcaption>via @Nero3D</figcaption></figure>
 
 The Positron is a full-speed CoreXY printer that folds into a filament box. It prints upside down, and that one choice is what makes the rest of the design possible.
 
@@ -67,7 +67,7 @@ A geared extruder built on LDO Orbiter parts pushes filament through a Bowden tu
 The bed is clear glass with a thin conductive layer, called ITO, on its back. Power runs through that layer to heat the glass, so you can watch the first layer go down. The coating is only microns thick, so [clean it with care](/Printers/Positron/Maintenance/#glass-bed).
 
 </div>
-<figure class="shot"><img src="/assets/photos/amiiglows.jpg" alt="Positron seen through its clear glass bed, with blue lighting" loading="lazy"><figcaption>Photo: @amiiglows</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/amiiglows.jpg" alt="Positron seen through its clear glass bed, with blue lighting" loading="lazy"><figcaption>via @amiiglows</figcaption></figure>
 </div>
 
 ### Two boards and a touchscreen
@@ -101,7 +101,7 @@ Release the Z belt tension, undo the thumbscrews, take off the bed and fold the 
 
 ## Where it came from
 
-The Positron V3 was designed by Kralyn. The Positron Team and LDO then spent two years turning it into the V3.2 kit, which is easier to build and more reliable. It is open source.
+The Positron v3 was designed by Kralyn. The Positron Team and LDO then spent two years turning it into the v3.2 kit, which is easier to build and more reliable. It is open source.
 
 ## Files
 
@@ -114,10 +114,10 @@ The Positron V3 was designed by Kralyn. The Positron Team and LDO then spent two
 ## Built by the community
 
 <div class="photos">
-<figure class="shot"><img src="/assets/photos/techjeeper.jpg" alt="Teal Positron base with honeycomb panels, lit up at night" loading="lazy"><figcaption>@TechJeeper</figcaption></figure>
-<figure class="shot"><img src="/assets/photos/koosh-fleet2.jpg" alt="A pink Positron and a purple Positron side by side on a workbench" loading="lazy"><figcaption>@Koosh</figcaption></figure>
-<figure class="shot"><img src="/assets/photos/nero3d-2.jpg" alt="Teal Positron on a fallen log in a park" loading="lazy"><figcaption>@Nero3D</figcaption></figure>
-<figure class="shot"><img src="/assets/photos/ironknight888.jpg" alt="Purple Positron on a desk beside its touchscreen" loading="lazy"><figcaption>@IronKnight888</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/techjeeper.jpg" alt="Teal Positron base with honeycomb panels, lit up at night" loading="lazy"><figcaption>via @TechJeeper</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/koosh-fleet2.jpg" alt="A pink Positron and a purple Positron side by side on a workbench" loading="lazy"><figcaption>via @Koosh</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/nero3d-2.jpg" alt="Teal Positron on a fallen log in a park" loading="lazy"><figcaption>via @Nero3D</figcaption></figure>
+<figure class="shot"><img src="/assets/photos/ironknight888.jpg" alt="Purple Positron on a desk beside its touchscreen" loading="lazy"><figcaption>via @IronKnight888</figcaption></figure>
 </div>
 
 [See the full gallery](https://positron3d.com/gallery.html)
