@@ -1,11 +1,6 @@
 ---
-title: Pi Imaging
-description: Flash the touchscreen SD card with PosiBerry
-published: true
-date: 2024-11-21T06:00:22.579Z
-tags: pi, flash, update, recovery, sdcard
-editor: markdown
-dateCreated: 2024-08-01T04:11:47.615Z
+title: Touchscreen image and backup
+description: Flash or back up the Raspberry Pi touchscreen controller.
 ---
 
 # Touchscreen Controller Imaging and Backup
@@ -25,30 +20,33 @@ The file is about 2.9 GB. The card needs to be at least 16 GB. On first boot the
 This is the guide for a fresh image on the Raspberry Pi CM4 touchscreen controller.
 
 When to use:
+
 - Pi operating system is corrupted
 - Failed updates
-- Factory reset 
+- Factory reset
 - Creating a backup SD Card
 
-*Imported Note: This will completely erase the SD card, if there are custom macros or settings, download them from Fluidd first.*
+*Important note: This will completely erase the SD card, if there are custom macros or settings, download them from Fluidd first.*
 
 ## When Not To Use
 If there are MCU connection issues a full reflash may not be needed.
-Download and add the latest Positron Configs from [Positron GitHub](https://github.com/Positron3D/PositronConfig) and try again, or proceed to [MCU Not Connecting](../../Hardware/Troubleshooting#mcu-not-connecting).
+Download and add the latest Positron Configs from [Positron GitHub](https://github.com/Positron3D/PositronConfig) and try again, or proceed to [MCU Not Connecting](/Printers/Positron/Troubleshooting/#main-board-or-toolhead-not-connecting).
 
 ### Supplies Needed
+
 - SD card, 16 GB or larger, and a card reader
 - [Balena Etcher](https://etcher.balena.io/), or another imaging program
 
 ## Download and Flash
 
 ### Etcher Method
+
 1. Insert the SD card and note the drive letter.
 2. Download [PosiBerry.img.gz](https://posidownload.thenetworkingguy.net/PosiBerry.img.gz), or open Etcher, choose flash from URL, and paste:
 
-```
-https://posidownload.thenetworkingguy.net/PosiBerry.img.gz
-```
+   ```
+   https://posidownload.thenetworkingguy.net/PosiBerry.img.gz
+   ```
 3. Select that SD card and click Flash.
 4. Power the Positron off, insert the card, check the cables, then turn it on. First boot restarts once, expands the card, and can sit on a black screen for a few minutes while Klipper starts.
 5. If you saved `printer.cfg` before flashing, copy your tuning values back.
@@ -58,12 +56,15 @@ https://posidownload.thenetworkingguy.net/PosiBerry.img.gz
 This section has instructions to backup the current OS on the Touchscreen Controller.
 
 ### Supplies Needed
+
 - 8GB or larger USB 3.0 flash drive
 - Touchscreen controller running an imaged SD Card from the previous section or has [image-backup](https://github.com/seamusdemora/RonR-RPi-image-utils) utility installed
-  
+
 ### Prepare to Backup
+
 - With the Positron powered off insert the flash drive into the available USB port, double check all cables are plugged in,
 then power on the machine.
+
 - In order to backup the Raspberry PI touchscreen controller, SSH access is needed and the image-backup utility installed.
 	1. Find the IP address of touchscreen from the onscreen buttons, menu -> network. If the RpiHotspot is turned off the IP
   address will be listed on the top line. The HotSpot button can be toggled if the IP address has not appeared yet.
@@ -73,13 +74,15 @@ then power on the machine.
   ssh pi@EnterIpAdressHere
   ```
   4. If using Windows PowerShell, it will prompt for the password but won't display anything when typing, just press enter when done.
-  
- ### Perform Backup
- Once logged into the Rapsberry Pi touchscreen controller using SSH, follow these steps to access the USB Drive to perform a backup.
- There are many different ways to perform the individual steps, but these work for this touchscreen.
+
+### Perform Backup
+
+Once logged into the Raspberry Pi touchscreen controller using SSH, follow these steps to access the USB Drive to perform a backup.
+There are many different ways to perform the individual steps, but these work for this touchscreen.
+
 - Enter these from the SSH terminal or command line, they may prompt for the password again.
 	1. Make a location for the flash drive to mount to.
-  ``` 
+  ```
   sudo mkdir /media/USBDRIVE
   ```
   2. Mount the drive to the previous location
@@ -91,14 +94,11 @@ then power on the machine.
   sudo image-check /media/USBDRIVE/PositronV32_stock.img
   ```
   4. If flash drive has the file PositronV32_stock.img the following command will update it and not create a duplicate.
-  Otherwise it will create a new backup .img with the name PositronV32_stock.img, any name that ends in .img can be used here. 
-  It is roughly 15 minutes to make a new .img or a few seconds to update an exising .img.
+  Otherwise it will create a new backup .img with the name PositronV32_stock.img, any name that ends in .img can be used here.
+  It is roughly 15 minutes to make a new .img or a few seconds to update an existing .img.
   ```
   sudo image-backup /media/USBDRIVE/PositronV32_stock.img
   ```
-  5. Now the Positron can be power down and flash drive removed.
+  5. Now the Positron can be powered down and flash drive removed.
   6. The uncompressed .img file uses about 6GB of space but will shrink to around 2GB if compressed to a .zip or .gz.
   Etcher can flash a SD Card from a zip or gz file, so it is fine to leave the backup compressed to save space.
-  
-  
-

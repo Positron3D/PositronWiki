@@ -15,10 +15,10 @@
   <header class="top">
     <a class="brand" href="{{ '/' | relative_url }}">
       <img src="{{ '/assets/brand/positron-lockup-amber.svg' | relative_url }}" alt="Positron 3D">
-      <span>Wiki</span>
+      <span>{% if page.url contains '/Printers/Positron/' %}Positron docs{% else %}Wiki{% endif %}</span>
     </a>
     <nav class="top-links">
-      <a href="https://positron3d.com">positron3d.com</a>
+      <a href="https://positron3d.com/printers.html">All printers</a>
       <a href="https://github.com/Positron3D/PositronWiki">GitHub</a>
       <a href="https://discord.com/invite/positron">Discord</a>
     </nav>
@@ -40,7 +40,7 @@
           {% endfor %}
           <a href="{{ item.url | relative_url }}"{% if section_on %} class="section-on"{% endif %}{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
           {% if item.children %}
-            <ul>
+            <ul{% unless section_on %} class="shut"{% endunless %}>
               {% for child in item.children %}
                 <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
               {% endfor %}
@@ -49,7 +49,7 @@
         {% endfor %}
       </div>
     </aside>
-    <nav class="toc" id="toc" hidden>
+    <nav class="toc{% if page.phone_toc == false %} wide-only{% endif %}" id="toc" hidden>
       <p class="eyebrow">On this page</p>
       <div class="toc-links"></div>
     </nav>
@@ -57,8 +57,6 @@
       {% assign crumb_parent_title = "" %}
       {% assign crumb_parent_url = "" %}
       {% assign crumb_title = page.title %}
-      {% assign chapter_n = 0 %}
-      {% assign chapter_total = 0 %}
       {% for item in site.data.nav %}
         {% if item.url == page.url %}
           {% assign crumb_title = item.title %}
@@ -68,16 +66,16 @@
             {% assign crumb_parent_title = item.title %}
             {% assign crumb_parent_url = item.url %}
             {% assign crumb_title = child.title %}
-            {% if item.title == "Assembly" %}
-              {% assign chapter_n = forloop.index %}
-              {% assign chapter_total = item.children | size %}
-            {% endif %}
           {% endif %}
         {% endfor %}
       {% endfor %}
       {% unless page.url == "/" %}
         <nav class="crumbs" aria-label="Breadcrumb">
           <a href="{{ '/' | relative_url }}">Home</a>
+          {% if page.url contains '/Printers/Positron/' and page.url != '/Printers/Positron/' and crumb_parent_url != '/Printers/Positron/' %}
+            <span aria-hidden="true">/</span>
+            <a href="{{ '/Printers/Positron/' | relative_url }}">Positron V3.2</a>
+          {% endif %}
           {% if crumb_parent_url != "" and crumb_parent_url != page.url %}
             <span aria-hidden="true">/</span>
             <a href="{{ crumb_parent_url | relative_url }}">{{ crumb_parent_title }}</a>
@@ -86,14 +84,6 @@
           <span>{{ crumb_title }}</span>
         </nav>
       {% endunless %}
-      {% if chapter_n > 0 %}
-        <p class="chapter">Chapter {{ chapter_n }} of {{ chapter_total }}</p>
-        {% if page.ldo_guide %}
-        <p class="chapter-note">Picture steps for this part are in the <a href="{{ page.ldo_guide }}">LDO guide</a>.</p>
-        {% else %}
-        <p class="chapter-note">Picture steps for the build are in <a href="https://ldomotion.com/guides">LDO's assembly guides</a>.</p>
-        {% endif %}
-      {% endif %}
       {{ content }}
     </article>
     <footer class="page-foot">
@@ -135,6 +125,7 @@
           {% endif %}
         {% endif %}
       {% endfor %}
+      {% unless seen %}{% assign prev_url = "" %}{% endunless %}
       {% if prev_url != "" or next_url != "" %}
         <nav class="neighbors" aria-label="Nearby pages">
           {% if prev_url != "" %}
@@ -206,6 +197,7 @@
 
       field.addEventListener("input", function () {
         var needle = field.value.trim().toLowerCase();
+        nav.classList.toggle("finding", needle !== "");
         Array.prototype.forEach.call(nav.querySelectorAll(".nav-scroll > a"), function (link) {
           var list = link.nextElementSibling;
           var items = list && list.tagName === "UL" ? Array.prototype.slice.call(list.children) : [];

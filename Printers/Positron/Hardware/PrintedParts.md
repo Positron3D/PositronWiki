@@ -1,25 +1,15 @@
 ---
-title: Printed Parts Guide
-description: 
-published: true
-date: 2024-10-31T02:42:54.108Z
-tags: 
-editor: markdown
-dateCreated: 2024-08-01T04:09:21.591Z
+title: Printed parts
+description: Files, print settings and how to read the file names.
 ---
 
-## [Github For Printed Parts](https://github.com/Positron3D/Positron/tree/main/Printed%20Parts%20%26%20CAD%20Models/Current%20Release%20Printed%20Parts)
+# Printed parts
 
-# Positron v3.2 Printed Parts
-Hello - all of these folders are what is required to build your Postiron.
+Print files are in the [printed parts folder on GitHub](https://github.com/Positron3D/Positron/tree/main/Printed%20Parts%20%26%20CAD%20Models/Current%20Release%20Printed%20Parts). Each folder has a readme with advisories for its parts. They're also [on Printables](https://www.printables.com/model/932474-positron-3d-parts).
 
-In each folder, you will find a readme, this will act as a general Key for the naming of the files, as well as a spot where we've added advisories for some parts. This is as simple as informing you if a part will not be seen from the exterior, if a part will be closely intact with a high temperature item such as a motor, or if a part is reccomended to be non-conductive for electrical isolation.
+## Print settings
 
-Please note that the folders here are grouped by assembly, and not by reccomended order of assembly. Please be sure to follow the guides provided on our wiki.
-
-# Reccomended Print Settings
-
- - Line Width; 0.4
+- Line Width; 0.4
  - Layer Height; 0.2
  - Infill; 40%
  - Infill Patterns; Honeycomb, Gyroid, Cubic, Grid.
@@ -27,16 +17,17 @@ Please note that the folders here are grouped by assembly, and not by reccomende
  - Top/Bottom; 6 Layers
  - No Supports - All pieces requiring supports already have supports included.
 
-  
+
 
 ABS or ASA is the recommended filament for most parts, PLA and PETG can be used for many accent pieces.
 
-# FILE NAME KEY:
+## Reading the file names
+
 Each file is named similar to the following;
 `Part Name - Quantity - Recommended Color - Minimum Material Type - Notes`
 
 ### Example 1;
-`Bed_Cable_Guide - 1x - Accent - PLA`  
+`Bed_Cable_Guide - 1x - Accent - PLA`
 
 This is the `Bed_Cable_Guide`, you need to print One of them, recommended in an accent color, and at the minimum in PLA.
 
@@ -45,5 +36,6 @@ This is the `Bed_Cable_Guide`, you need to print One of them, recommended in an 
 
 This is the `Z_PCB_Spacer`, you need to print One of them, you can use any color, at the minimum in ABS or ASA, and must not be conductive.
 
-# Questions or Comments
-Please feel free to join our [Discord](https://discord.com/invite/7XcvCBPH) to help with any feedback. We appreciate any and all feedback that can help us better improve our designs.
+## Prepare the parts
+
+Install the heat-set inserts and remove the support material from every part before you start building.

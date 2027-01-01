@@ -14,7 +14,7 @@ dateCreated: 2024-08-02T20:25:10.846Z
 <div class="hero">
   <div>
     <p>Handbooks, docs, and configurators for Positron machines and tools. Maintained by the Positron team and contributors.</p>
-    <p>Building a Positron? <a href="Printers/Positron/Getting-Started/">Start with the V3.2 handbook</a>. Converting a Prusa? <a href="#prusawire">Prusawire</a>. Everything else is below.</p>
+    <p>Building a Positron? <a href="Printers/Positron/Getting-Started/">Get started here</a>. Converting a Prusa? <a href="#prusawire">Prusawire</a>. Everything else is below.</p>
   </div>
   <img class="mark" src="positron_v3.2.0_render.png" alt="Positron V3.2, folded open beside the touchscreen">
 </div>
@@ -25,8 +25,8 @@ dateCreated: 2024-08-02T20:25:10.846Z
   <div class="card">
     <h3 id="positron-v32">Positron V3.2</h3>
     <p class="chips"><span class="chip">Current</span></p>
-    <p>Ultra-portable printer from The Positron Team and LDO. The handbook in this wiki covers the build, the tune, and repairs.</p>
-    <a class="go" href="Printers/Positron/Getting-Started/">Open the handbook</a>
+    <p>Ultra-portable printer from The Positron Team and LDO. These docs cover the build, setup, maintenance, and repairs.</p>
+    <a class="go" href="Printers/Positron/">Open the docs</a>
     <p class="more"><a href="https://positron3d.com">Project site</a></p>
   </div>
   <div class="card">

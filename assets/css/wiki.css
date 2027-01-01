@@ -725,3 +725,28 @@ body:has(.nav-toggle:focus-visible) .menu {
     justify-content: center;
   }
 }
+
+/* Menu: a section's pages show when you are in it, or while searching */
+.nav-scroll ul.shut { display: none; }
+.finding .nav-scroll ul.shut { display: block; }
+
+/* Photos */
+figure { margin: 0; }
+figcaption { margin-top: 6px; color: var(--muted); font-size: 0.85rem; }
+article figure img { width: 100%; max-width: none; object-fit: cover; }
+.shot { margin: 0 0 1.4rem; }
+.shot img { aspect-ratio: 16 / 9; }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px 24px; align-items: center; margin: 1.6rem 0; }
+.split .shot { margin: 0; }
+.split .shot img { aspect-ratio: 4 / 3; }
+.split h3 { margin-top: 0; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.photos .shot { margin: 0; }
+.photos .shot img { aspect-ratio: 4 / 3; }
+
+article table { width: 100%; }
+.card h4 { margin: 0; color: var(--text); font-size: 1.08rem; font-weight: 800; line-height: 1.15; }
+
+@media (max-width: 1199px) {
+  .toc.wide-only { display: none; }
+}
