@@ -26,7 +26,7 @@ A Prusa MK3/MK4 to Voron Switchwire conversion. It started as the 2025 April Foo
 
 ## Gluon Extruder
 
-Compact planetary extruder, designed by TheNomad for Positron 3D. It uses parts from the LDO Orbital gearbox and is meant to fit under 30 mm deep. It is still concept/alpha and has not been tested.
+Compact planetary extruder, designed by TheNomad for Positron 3D. It has a 6:1 ratio, is 31.4 mm deep, and is still an alpha. [Specs, flow tests and build cost](https://positron3d.com/gluon.html).
 
 - Repo: [Positron3D/Gluon-Extruder](https://github.com/Positron3D/Gluon-Extruder)
 

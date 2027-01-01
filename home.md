@@ -49,9 +49,9 @@ dateCreated: 2024-08-02T20:25:10.846Z
 <div class="cards">
   <div class="card">
     <h3 id="gluon-extruder">Gluon Extruder</h3>
-    <p class="chips"><span class="chip">Concept / alpha, untested</span></p>
-    <p>Compact planetary extruder from TheNomad. It uses LDO Orbiter parts and is meant to fit under 30 mm deep. It is still concept/alpha, and it has not been tested.</p>
-    <a class="go" href="https://github.com/Positron3D/Gluon-Extruder">Repo</a>
+    <p class="chips"><span class="chip">Alpha prototype</span></p>
+    <p>Compact 6:1 planetary extruder from TheNomad. It holds 23 mm³/s of PETG with a Rapido UHF, and is still an alpha.</p>
+    <a class="go" href="https://positron3d.com/gluon.html">See the Gluon</a>
   </div>
   <div class="card">
     <h3 id="clear">CLEAR</h3>
