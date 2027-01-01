@@ -1,63 +1,26 @@
-- title: Home
-  url: /
-- title: Projects
-  url: /Projects/
-- title: Getting started
-  url: /Printers/Positron/Getting-Started/
-- title: Printers
-  url: /Printers/
-- title: Hardware
-  url: /Printers/Positron/Hardware/
+- title: Positron v3.2
+  url: /Printers/Positron/
   children:
-    - title: Extruder
-      url: /Printers/Positron/Hardware/Extruder/
+    - title: Kit changelog
+      url: /Printers/Positron/Hardware/Changelog/
+- title: Get started
+  url: /Printers/Positron/Getting-Started/
+  children:
     - title: Printed parts
       url: /Printers/Positron/Hardware/PrintedParts/
-    - title: Troubleshooting
-      url: /Printers/Positron/Hardware/Troubleshooting/
-    - title: Changelog
-      url: /Printers/Positron/Hardware/Changelog/
-- title: Software
-  url: /Printers/Positron/Software/
+- title: Set up and calibrate
+  url: /Printers/Positron/Setup/
   children:
-    - title: Firmware
-      url: /Printers/Positron/Software/Firmware/
-    - title: Pi imaging
+    - title: Touchscreen image and backup
       url: /Printers/Positron/Software/PiImaging/
-    - title: Printer configs
-      url: /Printers/Positron/Software/PrinterConfigs/
-- title: Assembly
-  url: /Printers/Positron/Assembly/01PreparingPrintedParts/
-  children:
-    - title: 01 Printed parts
-      url: /Printers/Positron/Assembly/01PreparingPrintedParts/
-    - title: 02 Spool holder
-      url: /Printers/Positron/Assembly/02SpoolHolder/
-    - title: 03 Touch screen
-      url: /Printers/Positron/Assembly/03TouchScreen/
-    - title: 04 Bed V holder
-      url: /Printers/Positron/Assembly/04BedVHolder/
-    - title: 05 Extruder
-      url: /Printers/Positron/Assembly/05Extruder/
-    - title: 06 Z drive
-      url: /Printers/Positron/Assembly/06ZDrive/
-    - title: 07 Z column
-      url: /Printers/Positron/Assembly/07ZColumn/
-    - title: 08 Baseplate
-      url: /Printers/Positron/Assembly/08Baseplate/
-    - title: 09 Final assembly
-      url: /Printers/Positron/Assembly/09FinalAssembly/
 - title: Maintenance
   url: /Printers/Positron/Maintenance/
-  children:
-    - title: Cleaning
-      url: /Printers/Positron/Maintenance/Cleaning/
+- title: Troubleshooting
+  url: /Printers/Positron/Troubleshooting/
 - title: Mods
   url: /Printers/Positron/Mods/
   children:
-    - title: Z endstop
+    - title: Z endstop upgrade
       url: /Printers/Positron/Mods/Z-Endstop/
-    - title: Rollout
+    - title: Rollout macro
       url: /Printers/Positron/Mods/positron-rollout/
-- title: General troubleshooting
-  url: /Printers/General_Troubleshooting/

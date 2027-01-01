@@ -14,19 +14,19 @@ dateCreated: 2024-08-02T20:25:10.846Z
 <div class="hero">
   <div>
     <p>Handbooks, docs, and configurators for Positron machines and tools. Maintained by the Positron team and contributors.</p>
-    <p>Building a Positron? <a href="Printers/Positron/Getting-Started/">Start with the V3.2 handbook</a>. Converting a Prusa? <a href="#prusawire">Prusawire</a>. Everything else is below.</p>
+    <p>Building a Positron? <a href="Printers/Positron/Getting-Started/">Get started here</a>. Converting a Prusa? <a href="#prusawire">Prusawire</a>. Everything else is below.</p>
   </div>
-  <img class="mark" src="positron_v3.2.0_render.png" alt="Positron V3.2, folded open beside the touchscreen">
+  <img class="mark" src="positron_v3.2.0_render.png" alt="Positron v3.2, folded open beside the touchscreen">
 </div>
 
 ## Printers
 
 <div class="cards">
   <div class="card">
-    <h3 id="positron-v32">Positron V3.2</h3>
+    <h3 id="positron-v32">Positron v3.2</h3>
     <p class="chips"><span class="chip">Current</span></p>
-    <p>Ultra-portable printer from The Positron Team and LDO. The handbook in this wiki covers the build, the tune, and repairs.</p>
-    <a class="go" href="Printers/Positron/Getting-Started/">Open the handbook</a>
+    <p>Ultra-portable printer from The Positron Team and LDO. These docs cover the build, setup, maintenance, and repairs.</p>
+    <a class="go" href="Printers/Positron/">Open the docs</a>
     <p class="more"><a href="https://positron3d.com">Project site</a></p>
   </div>
   <div class="card">
@@ -49,9 +49,9 @@ dateCreated: 2024-08-02T20:25:10.846Z
 <div class="cards">
   <div class="card">
     <h3 id="gluon-extruder">Gluon Extruder</h3>
-    <p class="chips"><span class="chip">Concept / alpha, untested</span></p>
-    <p>Compact planetary extruder from TheNomad. It uses LDO Orbiter parts and is meant to fit under 30 mm deep. It is still concept/alpha, and it has not been tested.</p>
-    <a class="go" href="https://github.com/Positron3D/Gluon-Extruder">Repo</a>
+    <p class="chips"><span class="chip">6:1 direct drive</span></p>
+    <p>Ultra-compact extruder designed and tested by Georgijs. It holds 23 mm³/s of PETG with a Rapido UHF. Still a beta.</p>
+    <a class="go" href="https://positron3d.com/gluon.html">See the Gluon</a>
   </div>
   <div class="card">
     <h3 id="clear">CLEAR</h3>
