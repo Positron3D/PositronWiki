@@ -49,8 +49,8 @@ dateCreated: 2024-08-02T20:25:10.846Z
 <div class="cards">
   <div class="card">
     <h3 id="gluon-extruder">Gluon Extruder</h3>
-    <p class="chips"><span class="chip">Alpha prototype</span></p>
-    <p>Compact 6:1 planetary extruder from TheNomad. It holds 23 mm³/s of PETG with a Rapido UHF, and is still an alpha.</p>
+    <p class="chips"><span class="chip">6:1 direct drive</span></p>
+    <p>Ultra-compact extruder designed and tested by Georgijs. It holds 23 mm³/s of PETG with a Rapido UHF.</p>
     <a class="go" href="https://positron3d.com/gluon.html">See the Gluon</a>
   </div>
   <div class="card">
